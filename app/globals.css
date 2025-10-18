@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --espresso: #4B2E05;
+    --latte: #F8EBD0;
+    --caramel: #C6975D;
+    --charcoal: #2E2B28;
+    --cream: #FFF9F4;
+  }
+  
+  body {
+    @apply bg-cream text-charcoal font-sans;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    background: linear-gradient(135deg, var(--espresso) 0%, var(--caramel) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  
+  .glass-effect {
+    background: rgba(255, 249, 244, 0.7);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+  }
+  
+  .shadow-warm {
+    box-shadow: 0 10px 40px rgba(75, 46, 5, 0.15);
+  }
+}
